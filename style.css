@@ -1,0 +1,68 @@
+body{
+        background-color: rgb(208, 253, 215);
+        h1{
+            color: rgb(42, 140, 74);
+            text-align: center;
+            font-size: 40px;
+        }
+        
+      
+}
+.p1{
+font-family:"Brush Script MT", cursive;
+}
+.p2{
+    text-align: center;
+    font-family:cursive;
+    font-size: 20px;
+    transform: translate(0,-20px);
+}
+.p3{
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.p4{
+    text-align: center;
+    font-family:cursive; 
+     transform: translate(0,-10px);
+}
+.p5{
+       font-family:Verdana, Geneva, Tahoma, sans-serif;
+        transform: translate(0,-10px);
+}
+.p6{
+    text-align: center;
+    font-family:cursive; 
+    color: rgb(33, 150, 243);
+}
+#quien_soy{
+    margin: auto;
+    height: 200px;
+    width:800px;
+    text-align: center;
+    display: grid;
+    transform: translate(0,50px);
+    
+}
+
+#lista_lenguajes{
+    background-color: rgb(129, 201, 250) ;
+    height: 300px;
+    width: 250px;
+    padding-top:1px;
+    border-radius: 25px;
+    transform: translate(350px,150px);
+}
+#lista_herramientas{
+    background-color: rgb(129, 201, 250) ;
+    height: 300px;
+    width: 250px;
+    padding-top:1px;
+    border-radius: 25px;
+    transform: translate(900px,-157px);
+}
+#porfile{
+    border-radius: 50%;
+    transform: translate(580px);
+}
+
