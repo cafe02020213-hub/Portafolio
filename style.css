@@ -1,7 +1,7 @@
 body{
-        background-color: rgb(208, 253, 215);
+        background-color: rgb(92, 203, 95);
         h1{
-            color: rgb(42, 140, 74);
+            color: rgb(0, 0, 0);
             text-align: center;
             font-size: 40px;
         }
@@ -20,6 +20,7 @@ font-family:"Brush Script MT", cursive;
 .p3{
     text-align: center;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(239, 239, 239);
 }
 .p4{
     text-align: center;
@@ -33,36 +34,88 @@ font-family:"Brush Script MT", cursive;
 .p6{
     text-align: center;
     font-family:cursive; 
-    color: rgb(33, 150, 243);
+    color: rgb(239, 239, 239);
+}
+.p7{
+      font-family:cursive; 
+      float: left;
+      display: block;
+      color: rgb(0, 0, 0);
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    
+}
+.p7:hover{
+    background-color:rgb(129, 201, 250) ;
+}
+.p7 a.active{
+     background-color: rgb(9, 64, 127);
+}
+#list{
+  list-style-type: none;
+      margin: auto;
+      padding: 0;
+      overflow: hidden;
+      background-color:rgb(20, 102, 195);
+      width:589.9px;
+      border-radius:25px;
+      transform: translate(0px,150px);
+      
 }
 #quien_soy{
+     background-color: rgb(20, 102, 195);
+    background-repeat: no-repeat;
+    transform: translate(0px,400px);
+    height: 450px;
+    margin: -10px;
+    
+}
+#introduccion{
     margin: auto;
     height: 200px;
     width:800px;
     text-align: center;
     display: grid;
     transform: translate(0,50px);
-    
+    background-color: rgb(20, 102, 195);
 }
 
 #lista_lenguajes{
-    background-color: rgb(129, 201, 250) ;
-    height: 300px;
-    width: 250px;
+    margin: auto;
+    height:500px;
+    width: 400px;
     padding-top:1px;
     border-radius: 25px;
-    transform: translate(350px,150px);
+    transform: translate(500px,90px);
+    background-color: rgb(129, 201, 250) ;
+    box-shadow: 5px 5px 5px;
 }
 #lista_herramientas{
-    background-color: rgb(129, 201, 250) ;
-    height: 300px;
-    width: 250px;
+    margin: auto;
+    height: 500px;
+    width:  400px;
     padding-top:1px;
     border-radius: 25px;
-    transform: translate(900px,-157px);
+    transform: translate(-500px,-410px);
+    background-color: rgb(129, 201, 250);
+    box-shadow: 5px 5px 5px;
+}
+#Game_Dev{
+    margin: auto;
+    height: 450px;
+    width: 1250px;
+    padding-top: 1px;
+    border-radius: 25px;
+    background-color: rgb(129, 201, 250);
+    transform: translate(0px,200px);
+    box-shadow: 5px 5px 5px;
+}
+#portafolio{
+     transform: translate(0px,800px);
 }
 #porfile{
     border-radius: 50%;
-    transform: translate(580px);
+    transform: translate(580px,50px);
 }
 
