@@ -36,6 +36,38 @@ font-family:"Brush Script MT", cursive;
     font-family:cursive; 
     color: rgb(239, 239, 239);
 }
+.p7{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    transform: translate(0,-45px);
+}
+.p8{
+    font-family:cursive; 
+    transform: translate(15px,-30px);
+}
+.p9{
+    font-family:cursive;
+    color: rgb(239, 239, 239);
+    font-size: larger;
+}
+.p10{
+    font-family:cursive; 
+    color: rgb(239, 239, 239);
+    transform: translate(0,-20px);
+}
+.p11{
+    font-family:cursive; 
+    transform: translate(-400px,-360px);
+    margin: auto;
+    overflow: hidden;
+    width: 150px;
+}
+.p12{
+    text-align: center;
+    transform: translate(0,200px);
+    font-family: cursive;
+    font-size: xx-large;
+}
+
 .containerText{
     text-align: center;
     font-family:cursive; 
@@ -95,10 +127,33 @@ font-family:"Brush Script MT", cursive;
 #portafolio{
      transform: translate(0px,800px);
 }
+#firstTable{
+   width: auto;
+  height: auto;
+  padding-left: 3px;
+  border: 3px solid black;
+  margin: auto;
+  background-color: rgb(20, 102, 195);
+  transform: translate(0,-50px);
+
+}
 #porfile{
     border-radius: 50%;
     display: block;
     margin: auto;
+}
+#ftcRobot{
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    transform: translate(-550px,-350px);
+}
+#frcRobot{
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    transform: translate(-180px,0);
+    
 }
 .robotics{
   opacity: 1;
@@ -107,7 +162,29 @@ font-family:"Brush Script MT", cursive;
   height: 100%;
   transition: .5s ease;
   backface-visibility: hidden;
-  border-radius: 25%;
+  border-radius: 10%;
+}
+.first{
+    height: 635px;
+    width: 650px;
+    margin: auto;
+    transform: translate(400px,300px);
+    background-color:#009929 ;
+    padding: 20px;
+    border-radius: 10%;
+    overflow: hidden;
+}
+.gal{
+    height: 1500px;
+    width: 1300px;
+    margin: auto;
+    transform: translate(0,200px);
+    overflow: hidden;
+}
+.imageGal{
+    border-radius:25%;
+    padding: 30px;
+    
 }
 .overplay{
   position: absolute;
@@ -119,12 +196,12 @@ font-family:"Brush Script MT", cursive;
   width: 100%;
   height: 0;
   transition: .5s ease;
-  border-radius: 25%;
+  border-radius: 10%;
 
 }
 .container:hover .overplay {
    bottom: 0;
-  height: 100%;
+  height: 101%;
   cursor: pointer;
 }
 
