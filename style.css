@@ -5,8 +5,7 @@ body{
             text-align: center;
             font-size: 40px;
         }
-
-      
+  
 }
 .p1{
 font-family:"Brush Script MT", cursive;
@@ -25,7 +24,8 @@ font-family:"Brush Script MT", cursive;
 .p4{
     text-align: center;
     font-family:cursive; 
-     transform: translate(0,-10px);
+    transform: translate(0,-10px);
+    font-size: x-large;
 }
 .p5{
        font-family:Verdana, Geneva, Tahoma, sans-serif;
@@ -67,7 +67,16 @@ font-family:"Brush Script MT", cursive;
     font-family: cursive;
     font-size: xx-large;
 }
-
+.p13{
+    text-align: center;
+    transform: translate(0,400px);
+    font-family: cursive;
+    font-size: xx-large;
+}
+.p14{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    transform: translate(0,20px);
+}
 .containerText{
     text-align: center;
     font-family:cursive; 
@@ -75,11 +84,19 @@ font-family:"Brush Script MT", cursive;
     font-size: larger;
     text-decoration: none;
     color: #000;
+    margin: 3px;
     
 }
-.container {
+.containerGameDev{
+   position: relative;
+  transform: translate(0px,0px);
+  width: 250px;
+  height: 250px;
+  margin: auto;
+}
+.containerRobotics {
   position: relative;
-  transform: translate(-500px,500px);
+  transform: translate(-500px,250px);
   width: 250px;
   height: 250px;
   margin: auto;
@@ -96,6 +113,9 @@ font-family:"Brush Script MT", cursive;
      height: 50px;
      width: 100px;
      border-radius: 25%;
+}
+.back:hover{
+    scale: 1.1;
 }
 #quien_soy{
      background-color: rgb(20, 102, 195);
@@ -155,7 +175,7 @@ font-family:"Brush Script MT", cursive;
     transform: translate(-180px,0);
     
 }
-.robotics{
+.categorieImage{
   opacity: 1;
   display: block;
   width: 100%;
@@ -174,17 +194,65 @@ font-family:"Brush Script MT", cursive;
     border-radius: 10%;
     overflow: hidden;
 }
-.gal{
-    height: 1500px;
-    width: 1300px;
+.CroakandCode{
+    height: 625px;
+    width: 1350px;
     margin: auto;
-    transform: translate(0,200px);
+    transform: translate(0,300px);
+    background-color:#009929 ;
+    padding: 20px;
+    border-radius: 10%;
     overflow: hidden;
 }
-.imageGal{
-    border-radius:25%;
+.competencias{
+    margin: auto;
+    transform: translate(0,200px);
+    width:1300px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.extras{
+    margin: auto;
+    transform: translate(0,400px);
+    width:1300px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.card{
+   
+    width: 250px;
+    height: 250px;
     padding: 30px;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    margin: 0px;
     
+    
+
+}
+.card img{
+    position: absolute;
+    backface-visibility: hidden;
+    transition: 1s;
+    width: 250px;
+    height: 250px;
+}
+.card img:nth-child(2){
+ transform: rotateY(180deg);
+ border-radius:25%;
+}
+.card img:nth-child(1){
+ border-radius:25%;
+
+}
+.card:hover img:nth-child(2){
+    transform: rotateY(0deg);
+    
+}
+.card:hover img:nth-child(1){
+    transform: rotateY(-180deg);
 }
 .overplay{
   position: absolute;
@@ -199,7 +267,12 @@ font-family:"Brush Script MT", cursive;
   border-radius: 10%;
 
 }
-.container:hover .overplay {
+.containerRobotics:hover .overplay {
+   bottom: 0;
+  height: 101%;
+  cursor: pointer;
+}
+.containerGameDev:hover .overplay {
    bottom: 0;
   height: 101%;
   cursor: pointer;
