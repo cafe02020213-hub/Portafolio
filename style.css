@@ -7,8 +7,28 @@ body{
         }
   
 }
+.p0{
+    font-family:"Brush Script MT", cursive;
+    transform: translate(-430px,100px);
+    margin: auto;
+    font-size: 100px;
+}
+.p02{
+    font-family:"Brush Script MT", cursive;
+    transform: translate(-250px,100px);
+    margin: auto;
+    font-size: 80px;
+}
+.p05{
+    font-family:cursive;
+    transform: translate(-220px,130px);
+    margin: auto;
+    font-size: 30px;
+    width: 800px;
+    
+}
 .p1{
-font-family:"Brush Script MT", cursive;
+    font-family:"Brush Script MT", cursive;
 }
 .p2{
     text-align: center;
@@ -42,7 +62,7 @@ font-family:"Brush Script MT", cursive;
 }
 .p8{
     font-family:cursive; 
-    transform: translate(15px,-30px);
+    transform: translate(10px,-30px);
 }
 .p9{
     font-family:cursive;
@@ -76,29 +96,110 @@ font-family:"Brush Script MT", cursive;
 .p14{
     font-family:Verdana, Geneva, Tahoma, sans-serif;
     transform: translate(0,20px);
+    font-size: larger;
+}
+.p15{
+    font-family:cursive; 
+    transform: translate(350px,-300px);
+    font-size: x-large;
+}
+.p16{
+    text-align: center;
+    font-family: cursive;
+    font-size: xx-large;
+}
+.p17{
+    font-family:cursive; 
+    font-size: x-large;
+    padding-left:20px;
+}
+.p18{
+    text-align: center;
+    font-family: cursive;
+    font-size: xx-large;
+    padding-top: 500px;
+}
+.p19{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    transform: translate(0,-45px);
+    font-size: larger;
+}
+.p20{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+    transform: translate(0,-30px);
+}
+.p21{
+    font-family:cursive; 
+    padding-left:20px;
+    transform: translate(0,-50px);
+}
+.p22{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+    transform: translate(20px,-70px);
+}
+.p23{
+    text-align: center;
+    font-family:cursive; 
+    margin: auto;
+    font-size: xx-large;
+    transform: translate(0,-150px);
+}
+.p24{
+    font-family:cursive; 
+    color: rgb(239, 239, 239);
+    width: 85%;
+    transform: translate(0,-20px);
+    padding-left:22px;
+}
+#accounts{
+    transform: translate(-280px,-450px);
+    margin: auto;
+    width:700px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.account{
+   margin: 40px;
+}
+hr.gameDevDivisor{
+    transform: translate(-20px,-15px);
+    border: 4px,solid rgb(20, 102, 195);
+    border-radius: 10px;
+    width:1000px;
+
 }
 .containerText{
     text-align: center;
     font-family:cursive; 
     transform: translate(0,20px);
-    font-size: larger;
+    font-size: x-large;
     text-decoration: none;
     color: #000;
     margin: 3px;
     
 }
+.containerProyectos{
+   position: relative;
+  transform: translate(450px,-450px);
+  width: 350px;
+  height: 350px;
+  margin: auto;
+}
 .containerGameDev{
    position: relative;
-  transform: translate(0px,0px);
-  width: 250px;
-  height: 250px;
+  transform: translate(0px,-100px);
+  width: 350px;
+  height: 350px;
   margin: auto;
 }
 .containerRobotics {
   position: relative;
-  transform: translate(-500px,250px);
-  width: 250px;
-  height: 250px;
+  transform: translate(-450px,250px);
+  width: 350px;
+  height: 350px;
   margin: auto;
 }
 .back{
@@ -108,19 +209,21 @@ font-family:"Brush Script MT", cursive;
      font-family: cursive;
      text-decoration: none;
      color: #000;
-     border: 0px;
+     border: 3px solid black;
      cursor: pointer;
-     height: 50px;
-     width: 100px;
-     border-radius: 25%;
+     height: 60px;
+     width: 110px;
+     border-radius: 5%;
+     transition: transform 0.5s ease;
+
 }
 .back:hover{
-    scale: 1.1;
+    transform: scale(1.1);
 }
 #quien_soy{
      background-color: rgb(20, 102, 195);
     background-repeat: no-repeat;
-    transform: translate(0px,400px);
+    transform: translate(0px,0);
     height: 600px;
     margin: -10px;
     
@@ -137,7 +240,7 @@ font-family:"Brush Script MT", cursive;
 #conocimientos{
     margin: auto;
     height:500px;
-    width: 1300px;
+    width: 1200px;
     padding-top:1px;
     border-radius: 25px;
     transform: translate(0,90px);
@@ -158,9 +261,33 @@ font-family:"Brush Script MT", cursive;
 
 }
 #porfile{
-    border-radius: 50%;
+    border-radius: 10%;
     display: block;
     margin: auto;
+    transform: translate(450px,-230px);
+}
+#croakProfile{
+border-radius: 50%;
+    display: block;
+    margin: auto;
+    transform: translate(-350px,-300px);
+    width: 600px;
+    height: 600px;
+}
+#witchCraft{
+    border-radius: 25%;
+    display: block;
+    padding-top: 50px;
+    padding-left: 5px;
+    height: 300px;
+    height: 300px;
+    transition: transform 0.5s ease;
+    
+}
+#witchCraft:hover{
+   transform: scale(1.1);
+   
+   
 }
 #ftcRobot{
     border-radius: 50%;
@@ -204,6 +331,60 @@ font-family:"Brush Script MT", cursive;
     border-radius: 10%;
     overflow: hidden;
 }
+#gameJams{
+    margin: auto;
+    width:1500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    
+}
+#grupos{
+    transform: translate(0,-100px);
+    margin: auto;
+    width:1400px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.grupo{
+    margin: 30px;
+    height: 700px;
+    width: 400px;
+    background-color: rgb(82, 176, 85);
+    transition: transform 0.5s ease;
+}
+.grupo img{
+    width: 100%;
+    height: 300px;
+}
+.grupo:hover{
+    border: 2px  solid rgb(5, 125, 89);
+    transform: scale(1.1);
+    
+}
+.jam{
+    padding: 30px;
+}
+.gameDevText{
+    width: 700px;
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.gameDevImage{
+  width: 350px ;
+  height: 350px;
+  border-radius: 25%;
+  transform: translate(-50px,20px);
+  padding: 40px;
+}
+.gameDevImage img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 100% 100%;
+}
 .competencias{
     margin: auto;
     transform: translate(0,200px);
@@ -221,38 +402,38 @@ font-family:"Brush Script MT", cursive;
     justify-content: flex-start;
 }
 .card{
-   
     width: 250px;
     height: 250px;
-    padding: 30px;
+    position: relative;
     transform-style: preserve-3d;
     perspective: 1000px;
-    margin: 0px;
-    
-    
+    margin: 37px;  
+    transition: transform 1500ms;
 
 }
-.card img{
+.card:hover{
+    transform: rotateY(180deg);
+}
+.cardback{
+    background-color: rgb(20, 102, 195);
+    text-align: center;
+    transform: rotateY(180deg)
+}
+.cardImg{
+    height: 100%;
+    width: 100%;
+    border-radius: 25%;
+    
+}
+.cardfront,
+.cardback{
     position: absolute;
     backface-visibility: hidden;
     transition: 1s;
-    width: 250px;
-    height: 250px;
-}
-.card img:nth-child(2){
- transform: rotateY(180deg);
- border-radius:25%;
-}
-.card img:nth-child(1){
- border-radius:25%;
+    width: 100%;
+    height: 100%;
+    border-radius:25%;
 
-}
-.card:hover img:nth-child(2){
-    transform: rotateY(0deg);
-    
-}
-.card:hover img:nth-child(1){
-    transform: rotateY(-180deg);
 }
 .overplay{
   position: absolute;
@@ -277,8 +458,18 @@ font-family:"Brush Script MT", cursive;
   height: 101%;
   cursor: pointer;
 }
-
-
-
-
-
+.containerProyectos:hover .overplay{
+  bottom: 0;
+  height: 101%;
+  cursor: pointer;
+}
+.projectImage{
+    width: 350px ;
+  height: 350px;
+  border-radius: 25%;
+  padding: 60px;
+    transition: transform 0.5s ease;
+}
+.projectImage:hover{
+    transform: scale(1.1);
+}
