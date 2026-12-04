@@ -363,6 +363,8 @@ hr.gameDevDivisor{
     border-radius: 10%;
     display: block;
     margin: auto;
+    width: 400px;
+    height:600px;
     transform: translate(450px,-230px);
 }
 #croakProfile{
@@ -606,8 +608,8 @@ border-radius: 50%;
     transform: translate(0,600px);
    }
    #porfile{
-    width: 250px;
-    height: 350px;
+    width: 50%;
+    height: 100%;
     transform: translate(0px,0px);
    }
    #accounts{
