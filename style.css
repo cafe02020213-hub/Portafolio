@@ -589,9 +589,12 @@ border-radius: 50%;
    }
    .p05{
     font-size: 30px;
-    transform: translate(-190px,50px);
     width: 100px;
-    margin: auto
+    margin-left: 10px;
+    margin-right: 100px;
+    margin-bottom: 100px ;
+    text-align: initial;
+    transform: translate(0px,0px);
    }
    .p6{
     transform: translate(0,-30px)
@@ -605,14 +608,18 @@ border-radius: 50%;
    #porfile{
     width: 250px;
     height: 350px;
-    transform:translate(100px,-210px);
+    transform: translate(0px,0px);
    }
    #accounts{
-    transform: translate(0px,-200px);
+    transform: translate(0px,0px);
     width: 100%;
    }
    .account{
     margin: 20px
+   }
+   .intro{
+    display: flex;
+    margin-top: 50px;
    }
    #introduccion{
     width: 475px;
