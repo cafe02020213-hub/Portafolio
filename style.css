@@ -609,7 +609,7 @@ border-radius: 50%;
    }
    #accounts{
     transform: translate(0px,-200px);
-    width: 500px;
+    width: 100%;
    }
    .account{
     margin: 20px
