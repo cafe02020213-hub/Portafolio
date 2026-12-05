@@ -811,6 +811,8 @@ border-radius: 50%;
    #gameJams{
     width: 100%;
     overflow: hidden;
+    margin: 0%;
+    padding: 0px
    }
    .jam{
     width: 100%;
@@ -818,5 +820,6 @@ border-radius: 50%;
    .gameDevImage{
     margin: auto;
     transform: translate(0px,0px);
+    padding: 0%;
    }
 }
