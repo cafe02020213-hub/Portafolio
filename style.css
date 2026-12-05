@@ -666,6 +666,7 @@ border-radius: 50%;
    }
    hr.gameDevDivisor{
        width: 90%;
+       margin-top: 20px;
    }
    #porfile{
     width: 50%;
@@ -812,14 +813,16 @@ border-radius: 50%;
     width: 100%;
     overflow: hidden;
     margin: 0%;
-    padding: 0px
+    padding: 0px;
    }
    .jam{
     width: 100%;
+    padding: 0%;
    }
    .gameDevImage{
     margin: auto;
     transform: translate(0px,0px);
     padding: 0%;
+    margin-bottom: 20px;
    }
 }
