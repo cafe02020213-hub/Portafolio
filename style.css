@@ -231,11 +231,11 @@ hr.gameDevDivisor{
     transform: scale(1.1);
 }
 #quien_soy{
-     background-color: rgb(20, 102, 195);
+    background-color: rgb(20, 102, 195);
     background-repeat: no-repeat;
     transform: translate(0px,0);
     height: 600px;
-    margin: -0.55%;
+    margin: -8px;
     
 }
 #introduccion{
