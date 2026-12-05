@@ -682,10 +682,11 @@ border-radius: 50%;
    }
    #accounts{
     transform: translate(0px,0px);
-    width: 85%;
+    width: 100%;
+    padding: 0%;
    }
    .account{
-    margin: 20px;
+    margin-right: auto;
    }
    .intro{
     display: flex;
