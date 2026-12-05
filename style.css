@@ -191,6 +191,7 @@ hr.gameDevDivisor{
 }
 .containerGameDev{
    position: relative;
+  align-self: center;   
   transform: translate(0px,-100px);
   width: 350px;
   height: 350px;
@@ -262,8 +263,22 @@ hr.gameDevDivisor{
     position: relative;
     justify-content: center;
     align-items: center;
-    display: flex;
-    
+    display: flex;  
+}
+.smallLilypad2{
+    background: url("Imagenes/decoracion/lilypad.png");
+    background-size: 150%,150%;
+    height: 75px;
+    width: 75px;
+    margin: 100px;
+    padding: 0px;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    display: flex;  
 }
 .mediumLilypad{
     background: url("Imagenes/decoracion/lilypad.png");
@@ -624,45 +639,73 @@ border-radius: 50%;
     margin-top: 50px;
    }
    #introduccion{
-    width: 475px;
+    width: 95%;
    }
    #conocimientos{
     width:80%;
    }
    #linea1lilypad{
-   width: 100%;
+    width: 80%;
     height: 33%;
-
+    flex-wrap: wrap; 
+    justify-content: left;
+    align-items:center;
    }
     #linea2lilypad{
-   width: 100%;
+    width: 80%;
     height: 33%;
     transform: translate(0px,-100px);
+    flex-wrap: wrap; 
    }
     #linea3lilypad{
-   width: 100%;
+   width: 80%;
     height: 33%;
     transform: translate(0px,-100px);
+    flex-wrap: wrap; 
    }
    .smallLilypad{
-    height: 120px;
-    width: 120px;
-    margin: 10px;
-    transform: translate(-5px);  
+    height: 40%;
+    width: 20%;
+    margin: 30px;
+    margin-top:100px ;
+    transform: translate(0px,0px);  
+   }
+    .smallLilypad2{
+    height: 40%;
+    width: 15%;
+    margin: 0px;
+    transform: translate(0px,0px); 
+    margin-left: 300px;
+    padding: 10px;
    }
    .mediumLilypad{
     padding: 10px;
-    transform: translate(0,50px);
+    margin: 0px;
+    margin-top: 150px;
+    transform: translate(0px,0px);
+   height: 40%;
+    width: 18%;
    }
    .mediumLilypad2{
-    padding: 10px;
+    padding: 0px;
+    margin: 0px;
+    transform: translate(0px,0px);
+    height: 44%;
+    width: 15%;
    }
    .mediumLilypad3{
-    padding: 10px;
+    padding: 14px;
+    margin: 10px;
+    transform: translate(0px,0px);
+    height: 40%;
+    width: 10%;
    }
    .mediumLilypad4{
-    padding: 10px;
-    transform: translate(50px,350px);
+    padding: 15px;
+    margin: 0px;
+    transform: translate(0px,0px);
+    height: 40%;
+    width: 10%;
    }
    .containerRobotics{
     transform: translate(0px,300px);
