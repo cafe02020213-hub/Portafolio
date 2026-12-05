@@ -191,7 +191,6 @@ hr.gameDevDivisor{
 }
 .containerGameDev{
    position: relative;
-  align-self: center;   
   transform: translate(0px,-100px);
   width: 350px;
   height: 350px;
@@ -675,7 +674,7 @@ border-radius: 50%;
     width: 15%;
     margin: 0px;
     transform: translate(0px,0px); 
-    margin-left: 300px;
+    margin-left: 85%;
     padding: 10px;
    }
    .mediumLilypad{
