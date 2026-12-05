@@ -706,19 +706,19 @@ border-radius: 50%;
    .containerRobotics{
     transform: translate(0px,300px);
     margin-left: 25%;
-    width: 50%;
+    width: 75%;
     height: 50%;
    }
    .containerGameDev{
     transform: translate(0px,350px);
      margin-left: 25%;
-    width: 50%;
+    width: 75%;
     height: 50%;
    }
    .containerProyectos{
     transform: translate(0px,400px);
       margin-left: 25%;
-     width: 50%;
+     width: 75%;
      height: 50%;
    }
    #grupos{
