@@ -613,6 +613,7 @@ border-radius: 50%;
    .p0{
     font-size: 50px;
     transform: translate(0px,0px);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
    }
    .p02{
     font-size: 40px;
