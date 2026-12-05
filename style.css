@@ -683,10 +683,7 @@ border-radius: 50%;
    #accounts{
     transform: translate(0px,0px);
     width: 85%;
-    margin-left: 15%;
-   }
-   .account{
-    margin: 20px
+   margin: auto;
    }
    .intro{
     display: flex;
