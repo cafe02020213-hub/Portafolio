@@ -826,4 +826,10 @@ border-radius: 50%;
     padding: 0%;
     margin-bottom: 20px;
    }
+   .projectImage{
+    height: 50%;
+    width: 50%;
+    padding: 0%;
+    margin-left:25% ;
+   }
 }
