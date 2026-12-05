@@ -651,8 +651,9 @@ border-radius: 50%;
    }
    .p19{
     transform: translate(0px,0px);
-    width: 60%;
+    width: 50%;
     margin: 8px;
+    display: flex;
    }
    .p3{
     transform: translate(0,-50px);
