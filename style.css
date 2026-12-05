@@ -599,7 +599,13 @@ border-radius: 50%;
     transform: scale(1.1);
 }
 
-
+.JuegosDestacados{
+    margin: auto;
+    width:1500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
 
 
 
@@ -812,6 +818,12 @@ border-radius: 50%;
    }
    #gameJams{
     width: 100%;
+    overflow: hidden;
+    margin: 0%;
+    padding: 0px;
+   }
+   .JuegosDestacados{
+     width: 100%;
     overflow: hidden;
     margin: 0%;
     padding: 0px;
